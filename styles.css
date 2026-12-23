@@ -1,0 +1,98 @@
+:root {
+  --bg-color: #f4f1ec;
+  --text-color: #281e1e;
+  --books-section: #b9ae9d;
+  --details-section: #e3d9cd;
+  --border-color: #28141a;
+  --hover-color: #4f4545;
+}
+
+p,
+h1,
+h2,
+h3,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text-color);
+}
+
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-image: url(./images/root-background1.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 21px;
+}
+
+#root h1 {
+  padding: 10px 20px;
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: 35px;
+  background-color: var(--bg-color);
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+.books-section {
+  width: 400px;
+  padding: 15px;
+  background-color: var(--books-section);
+}
+
+.books-section ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+ul li {
+  padding: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+li button {
+  padding: 8px 10px;
+  font-size: 14px;
+  color: var(--bg-color);
+  background-color: var(--text-color);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+button:hover,
+button:focus {
+  background-color: var(--hover-color);
+}
+
+.details-section {
+  background-color: var(--details-section);
+  flex-grow: 1;
+}
